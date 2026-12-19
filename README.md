@@ -13,5 +13,3 @@
 <a href=https://en.pronouns.page/@Painkiller-_->Pronouns page!</a>
 
 <a href=https://wishingangel.atabook.org/>Ata!</a>
-
-All the logos isnt working! sorry!!!
