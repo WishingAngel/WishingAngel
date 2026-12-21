@@ -14,5 +14,5 @@
 
 <a href=https://wishingangel.atabook.org/>Ata!</a>
 
-![](https://files.catbox.moe/v2rm7m.jpeg)
- my lit guys hwiwoowow
+com info
+<a href=https://yukiissoootuff.straw.page//>Coms!</a>
